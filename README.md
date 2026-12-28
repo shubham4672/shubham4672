@@ -1,5 +1,5 @@
 <div align='center'>
-   <img src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" height="370" width="590" align="center"/><br/><br/>
+   <img src="https://camo.githubusercontent.com/acc28d1def7010ef2f537b36c6176d82c21e75c9cfa02bad436931272162575c/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" height="370" width="590" align="center"/><br/><br/>
 </div>
 <div align='center'>
    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=800&color=F7F7F7&background=FFFFFF00&center=true&width=435&lines=Hello%F0%9F%91%8B%2C+I'm+Shubham+Sharma" alt="Bio line" />
